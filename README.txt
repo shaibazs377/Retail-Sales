@@ -100,4 +100,4 @@ PROJECT FILES
 AUTHOR
 ------
 Shaibaj Shaikh
-Retail Sales Analytics Project
+Retail Sales Analysis Project
